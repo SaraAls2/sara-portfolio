@@ -6,6 +6,7 @@
     <title>Sara | Portfolio</title>
 
     <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
 </head>
 
 <body>
@@ -15,8 +16,9 @@
 
             <ul>
                 <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
                 <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
                 <li><a href="#contact">Contact</a></li>
             </u1>
         </nav>
@@ -24,44 +26,266 @@
 
     <section class="hero" id="home">
         <div class="hero-content">
-            <p class="subtitle">SOFTWARE ENGINEER</p>
 
-            <h1>Hi, i'm Sara.</h1>
+            <p class="subtitle reveal">WORLD'S BEST SOFTWARE ENGINEER</p>
 
-            <p class="description">
-                Computer Scince....
+            <h1 class="reveal">Hello, Sara Alsubaie.</h1>
+
+            <p class="description reveal">
+                Computer Science graduate with Honors, passionate about software development, building digital solutions, and creating meaningful user experiences.
             </p>
 
-            <div class="hero-buttons">
+            <div class="hero-buttons reveal">
                 <a href="#" class="btn-primary">Download CV</a>
-                <a href="projects" class="btn-secondary">View Projects</a>
+                <a href="#contact" class="btn-secondary">Get in Touch</a>
             </div>
         </div>
 
         <div class="hero-image">
-            <img src="memoji.png" alt="Sara Memoji">
+            
         </div>
     </section>
 
-    <section class="status-log">
+    <section class="status-log reveal">
         <h2>STATUS LOG</h2>
 
-        <div class="status-item">
+        <div class="status-item reveal">
             <span>01</span>
             <p>OPEN TO OPPORTUNITIES</p>
         </div>
 
-        <div class="status-item">
+        <div class="status-item reveal">
             <span>02</span>
             <p>BASED IN SAUDI ARABIA</p>
         </div>
 
-        <div class="status-item">
+        <div class="status-item reveal">
         <span>03</span>
-        <p>COMPUTER SCIENCE GRADUATE</p>
+        <p>LANGUAGES AR / EN</p>
         </div>
     </section>
 
+    <section class="experience" id="experience">
+        <div class="experience-heading reveal">
+            <p class="subtitle">MY JOURNEY</p>
+            <h2>Professional Experience</h2>
+        </div>
+
+        <div class="experience-list">
+            <div class="experience-card reveal">
+                 <div class="experience-info">
+                    <h3>Aseer Municipality</h3>
+                    <p class="experience-role">Data Analysis Specialist · Tamheer</p>
+                    <span class="experience-date">Jun 2026 – Dec 2026 · 6 Months</span>
+                 </div>
+
+                 <ul>
+                    <li>Analyzed data and prepared reports and dashboards to support decision-making.</li>
+                    <li>Designed digital platforms and contributed to improving technical solutions.</li>
+                 </ul>
+            </div>
+
+            <div class="experience-card reveal">
+                 <div class="experience-info">
+                    <h3>Emirate of Aseer Province</h3>
+                    <p class="experience-role">Co-op Trainee</p>
+                    <span class="experience-date">Feb 2025 - May 2025 · 4 Months</span>
+                 </div>
+
+                 <u1>
+                    <li>Prepared a digital transformation report with recommendations for service improvement.</li>
+                    <li>Developed an internship management system for trainee evaluations and supervisor communication.</li>
+                 </u1>
+            </div>
+    </div>
+         
+
+
+
+    </section>
+
+<section class="projects" id="projects">
+
+    <div class="projects-heading reveal">
+        <p class="subtitle">MY WORK</p>
+        <h2>Featured Projects</h2>
+        <p>A selection things i've built.</p>
+    </div>
+
+    <div class="projects-grid">
+
+        <!-- Riyadh Fashion Week -->
+        <a href="riyadh-fashion-week.html" class="project-link">
+
+            <div class="project-card">
+
+                <div class="project-image">
+                <img src="images/riyadh-fashion-week/cover.png"
+                alt="Riyadh Fashion Week Project Preview">
+                </div>
+
+                <div class="project-content">
+                    <h3>Riyadh Fashion Week</h3>
+
+                    <p>
+                        An independent UI/UX design practice focused on
+                        website recreation and interactive prototyping.
+                    </p>
+
+                    <span>Figma - UI/UX Design - Prototyping</span>
+                </div>
+
+            </div>
+
+        </a>
+
+        <!-- Najm+ -->
+        <a href="najm-plus.html" class="project-link">
+
+            <div class="project-card">
+
+                <div class="project-image">
+                    <img src="images/projects/najm-plus/cover-new.png"
+     alt="Najm+ Project Preview">
+                </div>
+
+                <div class="project-content">
+                    <h3>Najm+</h3>
+
+                    <p>
+                        A drone-assisted application for traffic accident
+                        assessment using machine learning.
+                    </p>
+
+                    <span>Flutter - Dart - Python - Firebase</span>
+                </div>
+
+            </div>
+
+        </a>
+
+    </div>
+
+</section>
+
+
+    <section class="skills" id="skills">
+        <div class="skills-heading reveal">
+            <p class="subtitle">MY EXPERTIES</p>
+            <h2>Skills & Technoligies</h2>
+        </div>
+
+<div class="technical-skills">
+    <h3 class="reveal">Technical Skills</h3>
+
+    
+<div class="skills-grid">
+
+    <div class="skill-card">
+        <div class="skill-icon">
+    <i data-lucide="panels-top-left"></i>
+</div>
+        <h4>Frontend Development</h4>
+        <span class="skill-technologies">HTML · CSS · JavaScript · UI/UX</span>
+        <p>Building responsive and user-friendly web interfaces.</p>
+    </div>
+
+    <div class="skill-card">
+        <div class="skill-icon">
+        <i data-lucide="server"></i>
+        </div>
+        <h4>Backend Development</h4>
+        <span class="skill-technologies">Python · Java · SQL</span>
+        <p>Developing application logic and working with databases and server-side concepts.</p>
+    </div>
+
+    <div class="skill-card">
+        <div class="skill-icon">
+        <i data-lucide="brain-circuit"></i>
+        </div>
+        <h4>Artificial Intelligence</h4>
+        <span class="skill-technologies">AI · Machine Learning · Azure AI</span>
+        <p>
+    Exploring AI concepts, machine learning,
+    and Azure AI services.</p>
+    <p>Certified in Microsoft Azure AI Fundamentals.</p>
+    </div>
+
+    <div class="skill-card">
+        <div class="skill-icon">
+        <i data-lucide="chart-no-axes-combined"></i>
+        </div>
+        <h4>Data Analysis</h4>
+        <span class="skill-technologies">Excel · Power BI · SQL</span>
+        <p>Analyzing data, creating reports, and extracting meaningful insights.</p>
+    </div>
+
+</div>
+
+
+        <div class="soft-skills">
+            <h3 class="reveal">Soft Skills</h3>
+            <div class="soft-skills-list">
+                <span class="soft-skill">Proplem Solving</span>
+                <span class="soft-skill">Critical Thinking</span>
+                <span class="soft-skill">Teamwork</span>
+                <span class="soft-skill">Communication</span>
+                <span class="soft-skill">Time Management</span>
+                <span class="soft-skill">Adaptability</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="contact-heading reveal">
+            <p class="subtitle">GET IN TOUCH</p>
+            <h2>Let's Connect</h2>
+            <p>Have an opportunity or just want to say hello?</p>       
+        </div>
+
+        <div class="contact-links">
+            <a href="mailto:sarahobaiedalsubaie@gmail.com" class="contact-card reveal">
+                <div class="contact-icon">✉</div>
+                <div>
+                    <h3>Email</h3>
+                    <p>Send me an email</p>
+                </div>
+                <span>↗</span>
+            </a>
+
+            <a href="https://www.linkedin.com/in/sara-alsubaie-b39905300/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-card reveal">
+                <div class="contact-icon">in</div>
+                <div>
+                    <h3>LinkedIn</h3>
+                    <p>Connect with me</p>
+                </div>
+                <span>↗</span>
+            </a>
+
+            <a href="https://github.com/SaraAls2"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-card reveal">
+                <div class="contact-icon">⌘</div>
+                <div>
+                    <h3>GitHub</h3>
+                    <p>Explore my projects</p>
+                </div>
+                <span>↗</span>
+            </a>
+
+
+
+        </div>
+    </section>
+
+
     <script src="script.js"></script>
+    <script>
+    lucide.createIcons();
+    </script>
 </body>
 </html>
