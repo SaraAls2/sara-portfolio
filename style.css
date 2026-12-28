@@ -99,6 +99,10 @@ nav a:hover {
     color: #F472B6
 }
 
+.btn-primary .external-arrow {
+    color: #191919;
+}
+
 .btn-secondary:hover {
     border-color: #F472B6;
     color: #F472B6;
@@ -338,6 +342,7 @@ nav a:hover {
     border-radius: 12px;
     text-decoration: none;
     transition: 0.3s ease;
+    justify-content: flex-start;
 }
 
 .contact-icon {
@@ -355,10 +360,10 @@ nav a:hover {
     height: 28px;
 }
 
-.contact-card > svg {
+.external-arrow {
     color: #F472B6;
-    width: 22px;
-    height: 22px;
+    font-size: 24px;
+    line-height: 1;
     margin-left: auto;
     flex-shrink: 0;
 }
@@ -444,10 +449,13 @@ nav a:hover {
     transition: 0.3s ease;
 }
 
-.recommendation-link svg {
-    width: 15px;
-    height: 15px;
-    flex-shrink: 0;
+.recommendation-link .external-arrow,
+.certification-link .external-arrow {
+    font-size: 16px;
+}
+
+.btn-primary .external-arrow {
+    font-size: 18px;
 }
 
 .recommendation-link:hover {
