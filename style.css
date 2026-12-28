@@ -1219,3 +1219,11 @@ nav a:hover {
     color: #F2F0EC;
     text-decoration: underline;
 }
+
+/* Recommendation Arrow */
+.recommendation-link .external-arrow {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1;
+    display: inline-block;
+}
